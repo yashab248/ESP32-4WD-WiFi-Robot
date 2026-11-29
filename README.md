@@ -325,7 +325,7 @@ The TB6612FNG standby input (STBY) is connected to 3.3 V to keep the drivers ena
 <p align="center"><em>Top-down view of the prototype wiring: ESP32 DevKit, TB6612FNG driver, status LEDs with resistors, and power distribution on the breadboards.</em></p>
 
 <p align="center">
-  <img src="media/photos/CircuitDIAGRAM.pdf" alt="Top-down view of the breadboard wiring: ESP32, TB6612FNG motor driver, status LEDs, and power connections" width="500">
+  <img src="media/photos/CircuitDIAGRAM.png" alt="Top-down view of the breadboard wiring: ESP32, TB6612FNG motor driver, status LEDs, and power connections" width="500">
 </p>
 <p align="center"><em>Formal Circuit Diagram.</em></p>
  
